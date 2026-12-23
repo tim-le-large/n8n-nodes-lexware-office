@@ -1,0 +1,44 @@
+{
+  "name": "n8n-nodes-lexware-office",
+  "version": "0.1.0",
+  "description": "Maintained n8n community node for lexoffice / Lexware Office (profile, contacts, invoices, vouchers, voucher list).",
+  "keywords": [
+    "n8n-community-node-package",
+    "lexoffice",
+    "lexware-office",
+    "xrechnung",
+    "zugferd",
+    "dach"
+  ],
+  "license": "MIT",
+  "homepage": "https://n8n-lexoffice.xrechnung-klar.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tim-le-large/n8n-nodes-lexware-office.git"
+  },
+  "main": "dist/nodes/LexwareOffice/LexwareOffice.node.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/LexwareOfficeApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/LexwareOffice/LexwareOffice.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.70.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Lexware Office → E-Rechnungs-Check",
+  "nodes": [
+    {
+      "name": "Webhook (New Voucher)",
+      "type": "n8n-nodes-base.webhook",
+      "parameters": { "path": "lexware-voucher", "httpMethod": "POST" },
+      "position": [240, 300]
+    },
+    {
+      "name": "Info",
+      "type": "n8n-nodes-base.set",
+      "parameters": {
+        "values": {
+          "string": [
+            { "name": "source", "value": "n8n-lexoffice.xrechnung-klar.de" }
+          ]
+        }
+      },
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Webhook (New Voucher)": {
+      "main": [[{ "node": "Info", "type": "main", "index": 0 }]]
+    }
+  }
+}
